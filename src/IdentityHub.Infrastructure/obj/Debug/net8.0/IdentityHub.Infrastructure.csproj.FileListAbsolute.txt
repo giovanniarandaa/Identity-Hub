@@ -1,0 +1,17 @@
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/bin/Debug/net8.0/IdentityHub.Infrastructure.deps.json
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/bin/Debug/net8.0/IdentityHub.Infrastructure.dll
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/bin/Debug/net8.0/IdentityHub.Infrastructure.pdb
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/bin/Debug/net8.0/IdentityHub.Application.dll
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/bin/Debug/net8.0/IdentityHub.Domain.dll
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/bin/Debug/net8.0/IdentityHub.Application.pdb
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/bin/Debug/net8.0/IdentityHub.Domain.pdb
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/obj/Debug/net8.0/IdentityHub.Infrastructure.csproj.AssemblyReference.cache
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/obj/Debug/net8.0/IdentityHub.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/obj/Debug/net8.0/IdentityHub.Infrastructure.AssemblyInfoInputs.cache
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/obj/Debug/net8.0/IdentityHub.Infrastructure.AssemblyInfo.cs
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/obj/Debug/net8.0/IdentityHub.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/obj/Debug/net8.0/Identity.41453B25.Up2Date
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/obj/Debug/net8.0/IdentityHub.Infrastructure.dll
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/obj/Debug/net8.0/refint/IdentityHub.Infrastructure.dll
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/obj/Debug/net8.0/IdentityHub.Infrastructure.pdb
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Infrastructure/obj/Debug/net8.0/ref/IdentityHub.Infrastructure.dll

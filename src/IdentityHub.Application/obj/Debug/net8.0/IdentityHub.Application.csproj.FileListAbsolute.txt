@@ -1,0 +1,15 @@
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/bin/Debug/net8.0/IdentityHub.Application.deps.json
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/bin/Debug/net8.0/IdentityHub.Application.dll
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/bin/Debug/net8.0/IdentityHub.Application.pdb
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/bin/Debug/net8.0/IdentityHub.Domain.dll
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/bin/Debug/net8.0/IdentityHub.Domain.pdb
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/obj/Debug/net8.0/IdentityHub.Application.csproj.AssemblyReference.cache
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/obj/Debug/net8.0/IdentityHub.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/obj/Debug/net8.0/IdentityHub.Application.AssemblyInfoInputs.cache
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/obj/Debug/net8.0/IdentityHub.Application.AssemblyInfo.cs
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/obj/Debug/net8.0/IdentityHub.Application.csproj.CoreCompileInputs.cache
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/obj/Debug/net8.0/Identity.37319548.Up2Date
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/obj/Debug/net8.0/IdentityHub.Application.dll
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/obj/Debug/net8.0/refint/IdentityHub.Application.dll
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/obj/Debug/net8.0/IdentityHub.Application.pdb
+/Users/giovanniaranda/Documents/GitHub/Identity-Hub/src/IdentityHub.Application/obj/Debug/net8.0/ref/IdentityHub.Application.dll

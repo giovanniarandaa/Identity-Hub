@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "H4o+rNFlbgprdX31hL+V6FXCOgsDVuokTwXzh+/whFg=",
+  "Source": "IdentityHub.API",
+  "BasePath": "_content/IdentityHub.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
